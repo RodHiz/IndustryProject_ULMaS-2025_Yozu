@@ -78,8 +78,8 @@ Check the licence of each source before reusing the data.
 ## Project documents
 
 - [Executive summary](docs/executive_summary.pdf): one page, as written for the project.
-- [Presentation slides](docs/Yozu- Predicted Road Damage using data- Software Development.docx.pdf): the team's slides for the pitch. Some slides describe more than this repository contains, including a Random Forest model that Hardy built. That code is not here. This repository holds the probit model.
-
+- [Presentation slides](docs/Industry%Project%–%Yozu%2.pdf): the team's slides for the pitch. Some slides describe more than this repository contains, including a Random Forest model that Hardy built. That code is not here. This repository holds the probit model.
+docs/Industry Project – Yozu 2.pdf
 ## Credits
 
 This was a team project with Hardy Chan, Isla Roberts and Caitlin Nield. I built the probit model, and did the literature review and research into other papers. That research covered how road damage has been scored before, including the Road Condition Indicator and the AASHTO equations.
