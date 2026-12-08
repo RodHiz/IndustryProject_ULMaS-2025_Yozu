@@ -75,6 +75,11 @@ The team also built a SQL database of road factors for the project. It is not in
 
 Check the licence of each source before reusing the data.
 
+## Project documents
+
+- [Executive summary](docs/executive_summary.pdf): one page, as written for the project.
+- [Presentation slides](docs/presentation.pdf): the team's slides for the pitch. I removed a draft notes slide and screenshots of emails with other people. Some slides describe more than this repository contains, including a Random Forest model that Hardy built. That code is not here. This repository holds the probit model.
+
 ## Credits
 
 This was a team project with Hardy Chan, Isla Roberts and Caitlin Nield. I built the probit model, and did the literature review and research into other papers. That research covered how road damage has been scored before, including the Road Condition Indicator and the AASHTO equations.
