@@ -78,7 +78,7 @@ Check the licence of each source before reusing the data.
 ## Project documents
 
 - [Executive summary](docs/executive_summary.pdf): one page, as written for the project.
-- [Presentation slides](docs/presentation.pdf): the team's slides for the pitch. I removed a draft notes slide and screenshots of emails with other people. Some slides describe more than this repository contains, including a Random Forest model that Hardy built. That code is not here. This repository holds the probit model.
+- [Presentation slides](docs/Yozu- Predicted Road Damage using data- Software Development.docx.pdf): the team's slides for the pitch. Some slides describe more than this repository contains, including a Random Forest model that Hardy built. That code is not here. This repository holds the probit model.
 
 ## Credits
 
