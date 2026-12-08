@@ -1,0 +1,22 @@
+Yozu repo changes: do these in VS Code, then commit.
+
+1. Copy these from this ZIP into the repo folder (overwrite when asked):
+   README.md
+   probit_model.py
+   requirements.txt
+   .gitignore
+   figures/  (new folder with two PNGs)
+
+2. Delete these three files (right-click in the Explorer, Delete):
+   Main_Script_PRobit_Model.py      (replaced by probit_model.py)
+   probitModel.py                   (hardcoded paths; target was built from order_cost, which was also an input)
+   researchFiles_temp/cleanedRoadData.csv   (exact copy of data/cleanedRoadData.csv)
+
+3. Rename the folder researchFiles_temp to raw_data
+   (right-click the folder, Rename).
+
+4. Source Control panel (Ctrl+Shift+G): check the changes, write a message
+   such as "Add README, tidy files, add held-out check", Commit, then Sync Changes.
+
+Nothing is lost by deleting: all old files stay in git history.
+Do not commit your local venv folder (it is in .gitignore now).
